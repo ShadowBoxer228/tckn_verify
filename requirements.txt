@@ -1,0 +1,5 @@
+streamlit==1.*
+zeep==4.*
+python-dotenv==1.*
+requests==2.*
+urllib3==2.*
